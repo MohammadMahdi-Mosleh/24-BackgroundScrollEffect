@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.container {
+    max-width: 800px;
+    width: 90%;
+    min-height: 100dvh;
+    padding-top: 50px;
+    margin: 0 auto;
+}
+
+.container h1 {
+    font-size: 50px;
+    text-transform: capitalize;
+}
+
+.container p {
+    margin-top: 20px;
+    color: #1c3455
+}
+
+/* BACKGROUND IMAGE */
+.bg-image {
+    width: 100%;
+    height: 100dvh;
+    background-image: url("img/unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
